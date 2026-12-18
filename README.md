@@ -4,6 +4,8 @@ Proyecto de Power BI. La pregunta es simple: **si alguien ahorró $100.000 por m
 
 ![Informe en vista real](imagenes/informe_vista_real.png)
 
+Versión en PDF, exportada desde Power BI: [informe_ahorro_argentina.pdf](informe_ahorro_argentina.pdf)
+
 ## Lo que encontré
 
 Si mirás los números nominales, parece que todo ganó. Cuando descontás la inflación (261,9% acumulada en el período), la historia cambia: **solo el plazo fijo empató**.
