@@ -1,6 +1,6 @@
 # Antes vs ahora: la misma plata, dos gestiones
 
-Después de publicar el primer tablero me preguntaron: "¿y comparado con antes?". Así que repetí exactamente la misma simulación en la gestión anterior.
+Después de publicar el primer tablero me quedó una duda: ¿y comparado con antes? Así que repetí exactamente la misma simulación en la gestión anterior.
 
 ![Antes vs ahora](antes_vs_ahora_HD.png)
 
@@ -16,12 +16,16 @@ Misma regla en las dos ventanas: $100.000 al inicio de cada mes durante 35 meses
 | Dólar blue | −13,5% | −24,7% |
 | Pesos sin invertir | −56,3% | −38,5% |
 
-Dato que me sorprendió: en los dos tramos los precios subieron casi lo mismo, alrededor de 262%. La diferencia está en el recorrido. Antes la inflación se aceleraba (35,8% anual en los primeros 12 meses, 160,9% en los últimos 12) y ahora se frena (166% en los primeros 12, 33,1% en los últimos 12). Por eso el que ahorró en pesos perdió menos ahora: la mayoría de sus aportes los hizo con la inflación ya baja.
+En los 35 meses los precios subieron 276,5% en el tramo anterior y 354,0% en el actual, que arranca con el salto de diciembre de 2023 (25,5% en un mes). La diferencia está en el recorrido. En el tramo anterior la inflación se aceleraba: 35,8% en los primeros 12 meses y 88,0% en los últimos 12 (llegó a 160,9% interanual en noviembre de 2023, ya fuera de esta ventana). En el actual se frena: 166,0% en los primeros 12 y 33,1% en los últimos 12. Ahora la suba fuerte fue al principio, cuando había pocos aportes hechos, y por eso el que guardó pesos perdió menos aunque los precios subieron más.
+
+**Corrección (23/12/2026):** la primera versión decía que en los dos tramos los precios subieron casi lo mismo (~262%). Esa cuenta dejaba afuera la inflación del primer mes de cada tramo. La tabla de resultados no cambió.
 
 Si se toman los 48 meses completos de la gestión anterior (dic-2019 a nov-2023), los pesos sin invertir pierden 80,2%.
 
 ## Limitaciones
-- Entre 2020 y 2023 el dólar oficial tenía cepo, tope de USD 200 por mes y recargos de hasta 65%: ese precio no estaba al alcance de todos.
+- El dólar oficial tuvo cepo en los dos tramos: en todo el anterior (tope de USD 200 por mes y recargos de hasta 65%) y hasta abril de 2025 en el actual. Ese precio no estaba al alcance de todos.
+- Las ventanas tienen 35 meses para que la comparación sea pareja, así que la anterior termina en octubre de 2022 y no incluye el último año de esa gestión.
+- El aporte es a principio de mes y el IPC es el promedio del mes, así que el salto de diciembre de 2023 queda captado solo en parte.
 - Bitcoin depende del ciclo mundial, no del gobierno. 2020-2021 fue un mercado alcista global.
 - El dólar blue es mercado informal y la fuente (Bluelytics) no es oficial.
 - Sin comisiones, impuestos ni spreads.
