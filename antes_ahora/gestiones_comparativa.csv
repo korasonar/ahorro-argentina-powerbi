@@ -1,0 +1,11 @@
+opcion,orden_opcion,periodo,orden_periodo,ganancia_real_pct
+Plazo fijo,1,Alberto Fernández (ene-20 a dic-23),1,-30.3
+Dólar oficial,2,Alberto Fernández (ene-20 a dic-23),1,22.79
+Bitcoin,3,Alberto Fernández (ene-20 a dic-23),1,140.98
+Dólar blue,4,Alberto Fernández (ene-20 a dic-23),1,-10.87
+Pesos sin invertir,5,Alberto Fernández (ene-20 a dic-23),1,-83.6
+Plazo fijo,1,Javier Milei (ene-24 a oct-26),2,1.32
+Dólar oficial,2,Javier Milei (ene-24 a oct-26),2,-14.56
+Bitcoin,3,Javier Milei (ene-24 a oct-26),2,-18.73
+Dólar blue,4,Javier Milei (ene-24 a oct-26),2,-22.68
+Pesos sin invertir,5,Javier Milei (ene-24 a oct-26),2,-36.17

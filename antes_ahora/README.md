@@ -2,6 +2,32 @@
 
 Después de publicar el primer tablero me quedó una duda: ¿y comparado con antes? Así que repetí exactamente la misma simulación en la gestión anterior.
 
+## Alberto Fernández vs Javier Milei
+
+![Alberto Fernández vs Javier Milei](fernandez_vs_milei_HD.png)
+
+| | Alberto Fernández (ene-20 a dic-23) | Javier Milei (ene-24 a oct-26) |
+|---|---|---|
+| Inflación promedio por mes | 5,40% | 3,86% |
+| Inflación acumulada | 1.146,5% | 261,9% |
+| Inflación de los últimos 12 meses | 211,4% | 33,1% |
+| Plazo fijo | −30,3% | +1,3% |
+| Dólar oficial | +22,8% | −14,6% |
+| Bitcoin | +141,0% | −18,7% |
+| Dólar blue | −10,9% | −22,7% |
+| Pesos sin invertir | −83,6% | −36,2% |
+
+**Mi criterio:** cuento diciembre de 2023 en la gestión de Fernández, porque para mí ese salto blanqueó un atraso que venía de antes. Es una decisión mía, no un dato: la devaluación de ese mes la anunció el gobierno de Milei, y hay quien se la carga a él. Con la misma regla, diciembre de 2019 no entra, porque corresponde a la gestión anterior a Fernández.
+
+**Cómo leerlo:**
+- Las gestiones duran distinto: 48 meses contra 34, y Milei sigue en el cargo. Lo acumulado no se compara directo; el promedio mensual sí.
+- El dólar oficial de Fernández da positivo justamente por contar ahí la devaluación de diciembre de 2023. Sin ese mes daría −31,4%.
+- Bitcoin depende del ciclo mundial, no del gobierno.
+
+Se reproduce con `python antes_ahora/gestiones.py`.
+
+## Versión publicada en X: los primeros 35 meses de cada gestión
+
 ![Antes vs ahora](antes_vs_ahora_HD.png)
 
 ## La comparación
@@ -50,6 +76,7 @@ La conclusión no cambia: el plazo fijo, el dólar oficial y los pesos salieron 
 - `comparativa.csv`: ganancia real por opción y período.
 - `inflacion_mensual.csv`: inflación mensual dic-2019 a oct-2026.
 - `comparativa_sin_traspaso.csv` y `sin_mes_de_traspaso.py`: la misma comparación sin dic-2019 ni dic-2023.
+- `gestiones.py`, `gestiones_comparativa.csv` y `gestiones_inflacion.csv`: Fernández vs Milei.
 - `armar.py`: arma los datos y corre la misma simulación del proyecto (`../simulacion.py`).
 
 Fuentes: INDEC (serie 148.3_INIVELNAL_DICI_M_26), BCRA (API v4.0, variables 4 y 12), Bluelytics, Binance. Datos descargados el 23/12/2026.

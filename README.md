@@ -22,7 +22,11 @@ Se aportaron $3.500.000 en 35 cuotas, que en pesos de octubre de 2026 equivalen 
 
 ## Antes vs ahora (actualización 23/12/2026)
 
-Repetí la misma simulación en la gestión anterior, con la misma cantidad de meses. Plazo fijo: −16,6% antes vs +0,3% ahora. Pesos sin invertir: −56,3% antes vs −38,5% ahora. Bitcoin y dólar blue fueron mejor antes. Sin contar el mes de traspaso de cada gestión (dic-2019 y dic-2023), la conclusión es la misma. Detalle, datos y limitaciones en [`antes_ahora/`](antes_ahora/).
+**Alberto Fernández vs Javier Milei.** La inflación promedió 5,4% por mes con Fernández y 3,9% con Milei. Los pesos y el plazo fijo salieron mejor con Milei; el dólar oficial, el blue y Bitcoin, con Fernández. Criterio del autor: diciembre de 2023 se cuenta en la gestión que se fue.
+
+![Alberto Fernández vs Javier Milei](antes_ahora/fernandez_vs_milei_HD.png)
+
+**Versión publicada en X, con los primeros 35 meses de cada gestión.** Repetí la misma simulación en la gestión anterior, con la misma cantidad de meses. Plazo fijo: −16,6% antes vs +0,3% ahora. Pesos sin invertir: −56,3% antes vs −38,5% ahora. Bitcoin y dólar blue fueron mejor antes. Sin contar el mes de traspaso de cada gestión (dic-2019 y dic-2023), la conclusión es la misma. Detalle, datos y limitaciones en [`antes_ahora/`](antes_ahora/).
 
 ![Antes vs ahora](antes_ahora/antes_vs_ahora_HD.png)
 
