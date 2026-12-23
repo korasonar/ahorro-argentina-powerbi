@@ -22,7 +22,7 @@ Se aportaron $3.500.000 en 35 cuotas, que en pesos de octubre de 2026 equivalen 
 
 ## Antes vs ahora (actualización 23/12/2026)
 
-Repetí la misma simulación en la gestión anterior, con la misma cantidad de meses. Plazo fijo: −16,6% antes vs +0,3% ahora. Pesos sin invertir: −56,3% antes vs −38,5% ahora. Bitcoin y dólar blue fueron mejor antes. Detalle, datos y limitaciones en [`antes_ahora/`](antes_ahora/).
+Repetí la misma simulación en la gestión anterior, con la misma cantidad de meses. Plazo fijo: −16,6% antes vs +0,3% ahora. Pesos sin invertir: −56,3% antes vs −38,5% ahora. Bitcoin y dólar blue fueron mejor antes. Sin contar el mes de traspaso de cada gestión (dic-2019 y dic-2023), la conclusión es la misma. Detalle, datos y limitaciones en [`antes_ahora/`](antes_ahora/).
 
 ![Antes vs ahora](antes_ahora/antes_vs_ahora_HD.png)
 
